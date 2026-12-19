@@ -10,6 +10,6 @@ Each archive holds the command line tool, the window (`mediacarve_gui`), `README
 
 Before they were attached, each executable was run on a raw image built from the repository's media fixtures and on an E01 from ewfprobe's fixtures, and it printed and wrote the same bytes as `python mediacarve.py`: the listings, the carved files and the zip's members. The window re-enters itself with `--cli` to run the tool; that call went through the same comparison, and the window was started and checked to stay up, and to carve a test image with its logo and icon loaded.
 
-None of the executables is code signed: Windows SmartScreen and macOS Gatekeeper will each ask once, and the README inside says what to do.
+The Windows executables are code signed as Alexis Brignoni, and each was run again after signing on its own architecture. The macOS and Linux executables are not signed: macOS Gatekeeper will ask once, and the README inside says what to do.
 
 `mediacarve.py` needs nothing built: `python3 mediacarve.py` works on macOS, Linux and Windows with the standard library alone. Put `ewfprobe.py` beside it to read `.E01` images.

@@ -32,9 +32,10 @@ mediacarve, built as standalone executables
 Both read the image read-only and write only to the output folder or zip you
 choose. They install nothing and need no administrator rights. They are built from
 mediacarve.py and mediacarve_gui.py in https://github.com/abrignoni/mediacarve by
-the repository's own GitHub Actions workflow, and are not code signed:
+the repository's own GitHub Actions workflow. On Windows they are code signed as
+Alexis Brignoni; on macOS and Linux they are not signed:
 
-  Windows   SmartScreen may ask once before running them. Unzip to a local
+  Windows   SmartScreen may still ask once before running them. Unzip to a local
             folder rather than running from a network share.
   macOS     Gatekeeper will refuse a downloaded, unsigned program on first
             run. Right-click (Control-click) it in Finder and choose Open,

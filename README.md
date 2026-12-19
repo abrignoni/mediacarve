@@ -50,8 +50,10 @@ itself. They carry [ewfprobe](https://github.com/abrignoni/ewfprobe), so they re
 (`.github/workflows/build-executables.yml`) requires each executable, and the window
 through its `--cli`, to print and write the same bytes as `python mediacarve.py` on a
 raw image built from the media fixtures and on an E01 from ewfprobe's fixtures, and
-checks the window starts and stays up. The executables are not code signed; the README
-inside each archive says what Windows SmartScreen and macOS Gatekeeper will ask.
+checks the window starts and stays up. The Windows executables are code signed as Alexis
+Brignoni (earlier releases are not), and each one is run again after signing. The macOS
+and Linux executables are not signed; the README inside each archive says what Gatekeeper
+will ask.
 
 ## Why this exists
 
